@@ -16,7 +16,7 @@
 </style>
 <g clip-path="url(#clip)">
   <rect width="300" height="420" fill="url(#bg)"/>
-
+  
   <rect x="-200" y="0" width="160" height="420" fill="url(#shine)" transform="skewX(-20)"><animate attributeName="x" values="-260;520" dur="3.2s" repeatCount="indefinite"/></rect>
 </g>
 <rect x="1.5" y="1.5" width="297" height="417" rx="21" fill="none" stroke="#a3adc2" stroke-opacity=".75" stroke-width="2"/>
@@ -27,7 +27,7 @@
 <text class="pop" x="150" y="160" text-anchor="middle" font-size="54">🐦</text>
 <g class="fade" font-family="'Inter','Noto Sans TC','PingFang TC','Microsoft JhengHei',sans-serif" text-anchor="middle">
   <text x="150" y="232" font-size="24" font-weight="800" fill="#eef0ff">晨型人</text>
-  <text x="150" y="260" font-size="13" fill="#a7adc8">17.9% 的 commit 在早上 5–9 點</text>
+  <text x="150" y="260" font-size="13" fill="#a7adc8">12.1% 的 commit 在早上 5–9 點</text>
   <rect x="108" y="300" width="24" height="5" rx="2.5" fill="#a3adc2"/><rect x="138" y="300" width="24" height="5" rx="2.5" fill="#ffffff22"/><rect x="168" y="300" width="24" height="5" rx="2.5" fill="#ffffff22"/><rect x="198" y="300" width="24" height="5" rx="2.5" fill="#ffffff22"/>
   <text x="150" y="380" font-size="12" fill="#a7adc8">@malilion · 2026</text>
 </g>

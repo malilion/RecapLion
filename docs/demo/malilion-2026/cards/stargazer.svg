@@ -16,7 +16,7 @@
 </style>
 <g clip-path="url(#clip)">
   <rect width="300" height="420" fill="url(#bg)"/>
-
+  
   <rect x="-200" y="0" width="160" height="420" fill="url(#shine)" transform="skewX(-20)"><animate attributeName="x" values="-260;520" dur="3.2s" repeatCount="indefinite"/></rect>
 </g>
 <rect x="1.5" y="1.5" width="297" height="417" rx="21" fill="none" stroke="#a3adc2" stroke-opacity=".75" stroke-width="2"/>
